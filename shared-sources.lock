@@ -1,4 +1,4 @@
-empire_pack_ci: 9139ca9f1604076cb2d4e0bdd9f1e72dfd4531ed
+empire_pack_ci: 30319e03f7311891b111fd2b5027f03cd18051c6
 files:
   code_execution/Invoke-Shellcode.ps1: 9ba4e555866a66540bd5f6fec44721ce16895b13a7a2b17c165372fbe28a5bbd
   code_execution/ntsd_x64.exe: 24ec91ff63b2e6c190ef3dbef0d5b6d817c17989b8de4a3f7db7fdf9cefde09d
