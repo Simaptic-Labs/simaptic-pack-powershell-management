@@ -1,0 +1,13 @@
+empire_pack_ci: 9139ca9f1604076cb2d4e0bdd9f1e72dfd4531ed
+files:
+  code_execution/Invoke-Shellcode.ps1: 9ba4e555866a66540bd5f6fec44721ce16895b13a7a2b17c165372fbe28a5bbd
+  code_execution/ntsd_x64.exe: 24ec91ff63b2e6c190ef3dbef0d5b6d817c17989b8de4a3f7db7fdf9cefde09d
+  code_execution/ntsd_x86.exe: af8f9e179a11606ec7ab6926d873f9beb553770f1db528e45cec992ac1959976
+  code_execution/ntsdexts_x64.dll: 78641a254be8c7996f07dfefe4d0aa18d49871b2782ebf3ea8b3ba54b6ca394e
+  code_execution/ntsdexts_x86.dll: d886ef59a9de613554445e02014fce98015596ba2f718b7fee9c888fb581ae13
+  credentials/Invoke-Mimikatz.ps1: cd29dfe9a817784276b109609de24f5d4c4c7cea201a1193518b12d3eef7cc91
+  management/Invoke-ReflectivePEInjection.ps1: 12a4928536931b74aaa09492e941a15ffeceaa0f514111bf37f9ee2ff10cd2f6
+  situational_awareness/network/powerview.ps1: efcc98de419810690bf88c39873d4871554eff40df9db7206a8d4108e5ec4420
+roots:
+- powershell/collection
+- powershell/management

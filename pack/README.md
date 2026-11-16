@@ -1,0 +1,53 @@
+# powershell-management
+
+PowerShell management modules
+
+## Modules
+
+- `powershell_collection_stage_local_data`
+- `powershell_management_base64_encode_file`
+- `powershell_management_clear_command_history`
+- `powershell_management_disable_firewall`
+- `powershell_management_disable_rdp`
+- `powershell_management_downgrade_account`
+- `powershell_management_enable_multi_rdp`
+- `powershell_management_enable_rdp`
+- `powershell_management_fsutil_indicator_removal`
+- `powershell_management_get_domain_sid`
+- `powershell_management_hide_artifacts`
+- `powershell_management_honeyhash`
+- `powershell_management_impair_history_logging`
+- `powershell_management_install_root_certificate`
+- `powershell_management_invoke_bypass`
+- `powershell_management_invoke_downloadfile`
+- `powershell_management_invoke_sharpchisel`
+- `powershell_management_invoke_socksproxy`
+- `powershell_management_lock`
+- `powershell_management_logoff`
+- `powershell_management_mailraider_disable_security`
+- `powershell_management_mailraider_get_emailitems`
+- `powershell_management_mailraider_get_subfolders`
+- `powershell_management_mailraider_mail_search`
+- `powershell_management_mailraider_search_gal`
+- `powershell_management_mailraider_send_mail`
+- `powershell_management_mailraider_view_email`
+- `powershell_management_masquerade_file`
+- `powershell_management_masquerade_location`
+- `powershell_management_phant0m`
+- `powershell_management_powercat`
+- `powershell_management_psinject`
+- `powershell_management_reflective_inject`
+- `powershell_management_remove_network_shares`
+- `powershell_management_rename_system_utilities`
+- `powershell_management_restart`
+- `powershell_management_runas`
+- `powershell_management_shinject`
+- `powershell_management_sid_to_user`
+- `powershell_management_spawn`
+- `powershell_management_spawnas`
+- `powershell_management_start_processasuser`
+- `powershell_management_timestomp`
+- `powershell_management_user_to_sid`
+- `powershell_management_vnc`
+- `powershell_management_wdigest_downgrade`
+- `powershell_management_zipfolder`
