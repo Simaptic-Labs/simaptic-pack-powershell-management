@@ -38,6 +38,28 @@ options:
       - Out-String
       - ConvertTo-Json
 script: |
+  function ConvertTo-LongPath {
+      # Compress-Archive fails on 8.3 short names ($env:TEMP is often stored as
+      # C:\Users\MA052~1.TOR\...). -Filter matches a short name and returns the
+      # long one; a component that doesn't exist yet is kept as given.
+      param([string]$Path)
+
+      $full = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($Path)
+      $root = [System.IO.Path]::GetPathRoot($full)
+      $long = $root
+      $parts = $full.Substring($root.Length) -split '[\\/]' | Where-Object { $_ }
+      foreach ($part in $parts) {
+          $match = $null
+          if ($part -notmatch '[\*\?\[\]]') {
+              $match = Get-ChildItem -LiteralPath $long -Filter $part -Force -ErrorAction SilentlyContinue |
+                  Select-Object -First 1
+          }
+          $name = if ($match) { $match.Name } else { $part }
+          $long = Join-Path $long $name
+      }
+      $long
+  }
+
   function Stage-LocalData {
       param(
           [string]$SourcePath,
@@ -51,14 +73,19 @@ script: |
           return
       }
 
-      if (-not (Test-Path $SourcePath)) {
+      # Expand the wildcard once here and hand Compress-Archive literal long
+      # paths, rather than letting it re-expand the pattern itself.
+      $sources = @(Resolve-Path -Path $SourcePath -ErrorAction SilentlyContinue |
+          ForEach-Object { ConvertTo-LongPath $_.ProviderPath })
+      if ($sources.Count -eq 0) {
           Write-Output "[-] Source path not found: $SourcePath"
           return
       }
 
       try {
-          Compress-Archive -Path $SourcePath -DestinationPath $destFile -Force
-          $fileInfo = Get-Item $destFile
+          $destFile = ConvertTo-LongPath $destFile
+          Compress-Archive -LiteralPath $sources -DestinationPath $destFile -Force
+          $fileInfo = Get-Item -LiteralPath $destFile
           Write-Output "[+] Data staged successfully."
           Write-Output "[+] Source: $SourcePath"
           Write-Output "[+] Archive: $destFile"

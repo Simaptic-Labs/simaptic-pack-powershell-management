@@ -5,6 +5,12 @@ All notable changes to `empire-pack-powershell-management` are documented here, 
 [semver](https://semver.org): patch for a module fix, minor for a new module or
 option, major for a removed or renamed module or a removed option.
 
+## [1.0.1]
+
+### Fixed
+
+- Fixed `powershell/collection/stage_local_data` failing with `An object at the specified path ... does not exist` when a path held an 8.3 short name, as `$env:TEMP` (its default destination) often does for user names like `m.torres`. The module now expands `SourcePath` itself and passes `Compress-Archive` literal long-form source and destination paths.
+
 ## [1.0.0]
 
 ### Added
