@@ -20,10 +20,6 @@ comments:
   - It does not support UDP or bind requests
   - https://github.com/BC-SECURITY/Invoke-SocksProxy
 options:
-  - name: Agent
-    description: Agent to run module on.
-    required: true
-    value: ''
   - name: remoteHost
     description: IP Address of the SocksProxy server.
     required: true

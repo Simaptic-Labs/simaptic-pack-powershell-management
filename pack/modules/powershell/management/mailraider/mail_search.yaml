@@ -24,10 +24,6 @@ comments:
   - https://github.com/xorrior/EmailRaider
   - http://www.xorrior.com/phishing-on-the-inside/
 options:
-  - name: Agent
-    description: Agent to run module on.
-    required: true
-    value: ''
   - name: DefaultFolder
     description: Name of the Outlook folder to search (e.g., Inbox, Sent Items).
     required: true

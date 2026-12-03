@@ -29,10 +29,6 @@ language: powershell
 min_language_version: '2'
 comments: []
 options:
-  - name: Agent
-    description: Agent to run module on.
-    required: true
-    value: ''
   - name: SID
     description: Security Identifier (SID) to translate to username.
     required: true

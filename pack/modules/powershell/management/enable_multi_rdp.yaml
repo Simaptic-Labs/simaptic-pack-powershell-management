@@ -34,10 +34,6 @@ min_language_version: '2'
 comments:
   - http://blog.gentilkiwi.com
   - http://clymb3r.wordpress.com/
-options:
-  - name: Agent
-    description: Agent to run module on.
-    required: true
-    value: ''
+options: []
 script_path: credentials/Invoke-Mimikatz.ps1
 script_end: Invoke-Mimikatz -Command '"ts::multirdp"';

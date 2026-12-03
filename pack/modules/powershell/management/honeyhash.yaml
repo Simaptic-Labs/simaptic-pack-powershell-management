@@ -26,10 +26,6 @@ min_language_version: '2'
 comments:
   - https://isc.sans.edu/diary/Detecting+Mimikatz+Use+On+Your+Network/19311/
 options:
-  - name: Agent
-    description: Agent to run module on.
-    required: true
-    value: ''
   - name: Domain
     description: Specifies the fake domain.
     required: true

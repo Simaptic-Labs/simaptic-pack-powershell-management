@@ -43,10 +43,6 @@ comments:
     this module. Chisel server should be started like so: "./chisel server --reverse"'
   - https://github.com/jpillora/chisel
 options:
-  - name: Agent
-    description: Agent to run module on.
-    required: true
-    value: ''
   - name: Server
     description: 'URL of the Chisel server. Format: http://<IP>:8080'
     required: true

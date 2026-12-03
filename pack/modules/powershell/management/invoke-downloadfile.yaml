@@ -33,10 +33,6 @@ min_language_version: '2'
 comments:
   - https://github.com/Smalls1652/Get-RandomPowerShellScripts/blob/master/Actions/Networking/Invoke-DownloadFile.ps1
 options:
-  - name: Agent
-    description: Agent to run module on.
-    required: true
-    value: ''
   - name: Url
     description: Remote directory to download file from.
     required: true

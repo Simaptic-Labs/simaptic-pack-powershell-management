@@ -22,11 +22,7 @@ opsec_safe: false
 language: powershell
 min_language_version: '2'
 comments: []
-options:
-  - name: Agent
-    description: Agent to run module on.
-    required: true
-    value: ''
+options: []
 script: |
   "'Restarting computer';Restart-Computer -Force"
 script_end: ''

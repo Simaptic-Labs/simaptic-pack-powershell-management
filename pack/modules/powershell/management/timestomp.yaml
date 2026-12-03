@@ -30,10 +30,6 @@ min_language_version: '2'
 comments:
   - http://obscuresecurity.blogspot.com/2014/05/touch.html
 options:
-  - name: Agent
-    description: Agent to run module on.
-    required: true
-    value: ''
   - name: FilePath
     description: Path to the file whose timestamps will be modified.
     required: true
