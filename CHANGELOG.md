@@ -5,6 +5,12 @@ All notable changes to `empire-pack-powershell-management` are documented here, 
 [semver](https://semver.org): patch for a module fix, minor for a new module or
 option, major for a removed or renamed module or a removed option.
 
+## [1.0.2]
+
+### Changed
+
+- `spawnas` builds its `.bat` launcher with the module's own helper instead of instantiating the core `windows_launcher_bat` stager template; the output is unchanged. Needed so core can retire the stager templates.
+
 ## [1.0.1]
 
 ### Fixed
