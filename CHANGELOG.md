@@ -9,7 +9,7 @@ option, major for a removed or renamed module or a removed option.
 
 ### Changed
 
-- `spawnas` builds its `.bat` launcher with the module's own helper instead of instantiating the core `windows_launcher_bat` stager template; the output is unchanged. Needed so core can retire the stager templates.
+- `spawnas` builds its `.bat` launcher with the module's own helper instead of instantiating the core `windows_launcher_bat` stager template; the generated output is unchanged. This removes the dependency on a core stager template that core is retiring.
 
 ## [1.0.1]
 

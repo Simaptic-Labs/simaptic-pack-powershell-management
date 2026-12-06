@@ -21,7 +21,11 @@ def _bat_launcher(  # noqa: PLR0913
     obfuscation_command=r"Token\All\1",
     bypasses="",
 ):
-    """Build a .bat launcher: ``start /B <one-liner>``, self-deleting if ``delete``."""
+    """Build a .bat launcher: ``start /B <one-liner>``, self-deleting if ``delete``.
+
+    Raises StagerGenerationException if the listener has no Host, the Language is
+    unsupported for the listener type, or the one-liner exceeds the length limit.
+    """
     with SessionLocal() as db:
         listener = main_menu.listenersv2.get_by_name(db, listener_name)
         host = listener.options["Host"]["Value"]
@@ -75,13 +79,13 @@ def _bat_launcher(  # noqa: PLR0913
         )
     else:
         raise StagerGenerationException(
-            f"launcher_bat does not support Language={language} with a "
+            f"spawnas does not support Language={language} with a "
             f"{listener_module} listener."
         )
 
     if len(launcher) > MAX_BAT_LAUNCHER_CHARS:
         raise StagerGenerationException(
-            "Launcher code is greater than 8192 characters."
+            f"Launcher code is greater than {MAX_BAT_LAUNCHER_CHARS} characters."
         )
 
     code = f"@echo off\nstart /B {launcher}"
