@@ -1,4 +1,4 @@
-# empire-pack-powershell-management
+# simaptic-pack-powershell-management
 
 PowerShell management modules
 
